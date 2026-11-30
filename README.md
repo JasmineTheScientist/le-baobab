@@ -22,15 +22,13 @@ Mobile-first, 100 % statique, réservation en un clic sur WhatsApp.
 
 ## Choix techniques
 
-| Domaine          | Choix  techniques                           |
-| ---              | ---                                         |
+| Domaine          | Choix  techniques                             |
+| ---              | ---                                           |
 | **Stack**        | Next.js 16 (App Router), TypeScript, Tailwind CSS et lucide-react    |
-| **Performance**  | Pages statiques, image du hero préchargée, images optimisées avec `next/image`, polices avec `next/font`, carte chargée en différé                                                   |
-
-| **Accessibilité**| Contrastes WCAG AA, navigation clavier, lien d'évitement, annonce du filtre avec `aria-live`, respect de `prefers-reduced-motion`                                             |
-
-| **SEO**          | Métadonnées, Open Graph et données structurées schema.org `Restaurant`   avec    horaires   |
-| **Maintenance** | Configuration centralisée dans `lib/constants.ts` et contenu dans `lib/data.ts`  |
+| **Performance**  | Pages statiques, image du hero préchargée, images optimisées avec `next/image`, polices avec `next/font`, carte chargée en différé                                                          |
+| **Accessibilité**| Contrastes WCAG AA, navigation clavier, lien d'évitement, annonce du filtre avec `aria-live`, respect de `prefers-reduced-motion`                                            |
+| **SEO**          | Métadonnées, Open Graph et données structurées schema.org `Restaurant`   avec    horaires                          |
+| **Maintenance** | Configuration centralisée dans `lib/constants.ts` et contenu dans `lib/data.ts`                                       |
 
 ---
 
