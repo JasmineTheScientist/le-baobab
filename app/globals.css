@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* compense la navbar sticky lors des sauts d'ancre */
+    scroll-padding-top: 5rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-cream font-sans text-espresso antialiased;
+  }
+
+  /* Focus visible clair pour la navigation clavier (accessibilité) */
+  :focus-visible {
+    @apply outline-none ring-2 ring-terracotta ring-offset-2 ring-offset-cream;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Conteneur commun à toutes les sections */
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  /* Boutons réutilisables */
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 text-[15px] font-semibold transition duration-300 ease-out active:scale-[.98];
+  }
+  .btn-primary {
+    @apply btn bg-terracotta text-white shadow-soft hover:bg-terracotta-dark hover:shadow-lift;
+  }
+  .btn-whatsapp {
+    /* vert WhatsApp assombri pour un contraste AA avec le texte blanc */
+    @apply btn bg-[#13804A] text-white shadow-soft hover:bg-[#0F6B3D] hover:shadow-lift;
+  }
+  .btn-ghost-light {
+    @apply btn border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20;
+  }
+  .btn-outline {
+    @apply btn border border-espresso/20 text-espresso hover:border-espresso hover:bg-espresso hover:text-cream;
+  }
+
+  /* Petit sur-titre de section */
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-terracotta;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-8 bg-current;
+  }
+}
