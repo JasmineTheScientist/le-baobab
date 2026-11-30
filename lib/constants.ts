@@ -18,7 +18,7 @@ export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURICo
 )}`;
 
 /** URL publique du site (utilisée pour le SEO / Open Graph) */
-export const SITE_URL = "https://le-baobab.vercel.app";
+export const SITE_URL = "https://le-baobab-mu.vercel.app/";
 
 export const RESTAURANT = {
   name: "Le Baobab",

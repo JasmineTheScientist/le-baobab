@@ -5,7 +5,7 @@ Mobile-first, 100 % statique, réservation en un clic sur WhatsApp.
 
 > **Projet de démonstration.** Le restaurant et ses coordonnées sont fictifs. Les photos utilisées par le site se trouvent dans `public/images/`.
 
-**🔗 Démo en ligne : [le-baobab.vercel.app](https://le-baobab.vercel.app)** 
+**🔗 Démo en ligne : [le-baobab-mu.vercel.app/](https://le-baobab-mu.vercel.app/)**
 
 ![Aperçu du site Le Baobab](docs/apercu.png)
 
